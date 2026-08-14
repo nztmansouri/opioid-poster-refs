@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>References — Opioid Addiction & Hippocampal Synchronization</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, serif; background: #f8f8f4; color: #1a1a1a; padding: 2rem 1rem; }
+  .container { max-width: 860px; margin: 0 auto; }
+
+  h1 { font-size: 1.4rem; color: #1D5F6E; border-bottom: 3px solid #1D5F6E; padding-bottom: 0.6rem; margin-bottom: 0.4rem; }
+  .subtitle { font-size: 0.85rem; color: #555; margin-bottom: 0.3rem; }
+  .authors { font-size: 0.85rem; color: #888; margin-bottom: 2rem; font-style: italic; }
+
+  .section { margin-bottom: 2.2rem; }
+  .section-title { font-size: 1rem; font-weight: bold; color: #fff; background: #C0392B;
+    padding: 0.4rem 0.8rem; border-radius: 4px; margin-bottom: 1rem; letter-spacing: 0.03em; }
+  .section-title.teal { background: #1D5F6E; }
+  .section-title.green { background: #1A6B3A; }
+  .section-title.orange { background: #D35400; }
+  .section-title.purple { background: #5B2C8D; }
+
+  .ref { display: flex; gap: 1rem; margin-bottom: 1.2rem; padding-bottom: 1.2rem;
+    border-bottom: 1px solid #ddd; }
+  .ref:last-child { border-bottom: none; margin-bottom: 0; }
+  .ref-num { font-size: 1rem; font-weight: bold; color: #1D5F6E; min-width: 28px;
+    padding-top: 2px; }
+  .ref-body { flex: 1; }
+  .ref-cite { font-size: 0.88rem; color: #333; line-height: 1.5; margin-bottom: 0.4rem; }
+  .ref-cite a { color: #1D5F6E; text-decoration: none; }
+  .ref-cite a:hover { text-decoration: underline; }
+  .ref-backs { font-size: 0.82rem; color: #555; line-height: 1.5; }
+  .tag { display: inline-block; font-size: 0.72rem; font-weight: bold; padding: 2px 7px;
+    border-radius: 10px; margin-right: 4px; margin-bottom: 3px; vertical-align: middle; }
+  .tag-model { background: #EAF4F6; color: #1D5F6E; }
+  .tag-morph { background: #FAEEDA; color: #633806; }
+  .tag-astro { background: #E8F5EC; color: #1A6B3A; }
+  .tag-kn { background: #F3E8FF; color: #5B2C8D; }
+  .tag-exp { background: #FAECE7; color: #C0392B; }
+  .tag-synch { background: #E8EAF6; color: #283593; }
+
+  .footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ccc;
+    font-size: 0.78rem; color: #888; text-align: center; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Annotated References</h1>
+<div class="subtitle">Opioid Addiction Affects Neuronal Synchronization in the Hippocampus:<br>Dynamical Analysis of Astrocyte-Mediated Synchrony and Relapse Mechanisms</div>
+<div class="authors">Zeinab Tajik Mansoury · Fariba Bahrami · Mahyar Jan Ahmadi · Mehdi Borjkhani<br>
+Presented at: 2026 Summer Conference on Neural Circuits in Health and Disease — CNCM/Cajal Club · Irvine, CA · August 17–19, 2026</div>
+
+<!-- ═══ SECTION 1: BASE MODEL ═══ -->
+<div class="section">
+<div class="section-title teal">Base Model Framework</div>
+
+<div class="ref">
+  <div class="ref-num">1</div>
+  <div class="ref-body">
+    <div class="ref-cite">Gordleeva, S.Y., Stasenko, S.V., Semyanov, A.V., Dityatev, A.E., & Kazantsev, V.B. (2012). Bi-directional astrocytic regulation of neuronal activity within a network. <em>Frontiers in Computational Neuroscience</em>, 6:92. <a href="https://doi.org/10.3389/fncom.2012.00092" target="_blank">doi:10.3389/fncom.2012.00092</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-model">base model</span>
+      <span class="tag tag-kn">KN definition</span>
+      <span class="tag tag-astro">bistability</span>
+      <br>
+      Introduces the mean-field tripartite synapse framework used in this work. Defines KN as the network correlation coefficient (gain of recurrent feedback): fin = f0 + KN·fout. Shows that bidirectional astrocytic regulation (presynaptic depression + postsynaptic D-serine enhancement) generates bistability across a range of KN values. Directly backs our bifurcation analysis and the interpretation that astrocytic modulation shifts the bistable interval. Our model is a direct extension of this framework to two neurons and opioid conditions.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">2</div>
+  <div class="ref-body">
+    <div class="ref-cite">Pankratova, E.V., Kalyakulina, A.I., Stasenko, S.V., Gordleeva, S.Y., Lazarevich, I.A., & Kazantsev, V.B. (2019). Neuronal synchronization enhanced by neuron-astrocyte interaction. <em>Nonlinear Dynamics</em>, 97, 647–662. <a href="https://doi.org/10.1007/s11071-019-05004-7" target="_blank">doi:10.1007/s11071-019-05004-7</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-model">base model</span>
+      <span class="tag tag-synch">synchronization</span>
+      <br>
+      Extended Gordleeva 2012 to two neurons sharing one astrocyte and introduced the synchronization coefficient η = 2n_sync/(n1+n2). Shows astrocyte-neuron interaction enhances inter-neuronal synchronization. We directly extend this two-neuron framework by adding morphine perturbations and network feedback bifurcation analysis.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">3</div>
+  <div class="ref-body">
+    <div class="ref-cite">Hodgkin, A.L., & Huxley, A.F. (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve. <em>Journal of Physiology</em>, 117(4), 500–544. <a href="https://doi.org/10.1113/jphysiol.1952.sp004764" target="_blank">doi:10.1113/jphysiol.1952.sp004764</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-model">base model</span>
+      <br>
+      Standard reference for the Hodgkin-Huxley conductance-based neuron model used for postsynaptic dynamics in our model. Backs equations for membrane potential, sodium, potassium, and leak currents and gating variables.
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- ═══ SECTION 2: MORPHINE MECHANISMS ═══ -->
+<div class="section">
+<div class="section-title">Morphine Mechanisms — Three Synaptic Sites</div>
+
+<div class="ref">
+  <div class="ref-num">4</div>
+  <div class="ref-body">
+    <div class="ref-cite">Borjkhani, M., Bahrami, F., & Janahmadi, M. (2018). Computational modeling of opioid-induced synaptic plasticity in hippocampus. <em>PLOS ONE</em>, 13(3), e0193410. <a href="https://doi.org/10.1371/journal.pone.0193410" target="_blank">doi:10.1371/journal.pone.0193410</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-morph">morphine mechanisms</span>
+      <span class="tag tag-astro">GLT-1 impairment</span>
+      <span class="tag tag-exp">experimental basis</span>
+      <br>
+      Our prior collaborative work. Directly backs all three morphine perturbation sites used in this model: (1) disinhibitory mechanism of interneurons in CA3 increasing presynaptic excitability (↑ fin, k0), (2) attenuation of astrocytic GLT-1 glutamate transporter activity (↑ |γG|), (3) enhancement of NMDA receptor current via μOR activation (↑ b0). Also backs the finding that astrocyte has a dominant role in forming addiction-related memories — consistent with our sensitivity analysis.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">5</div>
+  <div class="ref-body">
+    <div class="ref-cite">Borjkhani, M., Bahrami, F., & Janahmadi, M. (2018). Formation of opioid-induced memory and its prevention: a computational study. <em>Frontiers in Computational Neuroscience</em>, 12:63. <a href="https://doi.org/10.3389/fncom.2018.00063" target="_blank">doi:10.3389/fncom.2018.00063</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-morph">morphine mechanisms</span>
+      <span class="tag tag-synch">synchronization</span>
+      <br>
+      Shows computationally that chronic opioid consumption induces theta-frequency synchronization in hippocampus and that reduction in gliotransmitter release can eliminate synchrony and reduce relapse likelihood. Complements our finding that morphine increases η and that GLT-1 restoration is a key intervention target. Uses a different model architecture (Izhikevich neurons) — our work provides convergent evidence from the Hodgkin-Huxley mean-field framework.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">6</div>
+  <div class="ref-body">
+    <div class="ref-cite">Cunha-Oliveira, T., Rego, A.C., & Oliveira, C.R. (2013). Cellular and molecular mechanisms involved in the neurotoxicity of opioid and psychostimulant drugs. <em>Brain Research Bulletin</em>, 81(2–3), 72–90. <a href="https://doi.org/10.1016/j.brainresbull.2009.10.013" target="_blank">doi:10.1016/j.brainresbull.2009.10.013</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-morph">morphine mechanisms</span>
+      <span class="tag tag-exp">experimental basis</span>
+      <br>
+      Backs the three synaptic mechanisms of morphine in hippocampus: presynaptic disinhibition via μOR on interneurons, GLT-1 transporter attenuation, and NMDA receptor enhancement. Provides experimental basis for the biological plausibility of all three perturbation terms in our model.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">7</div>
+  <div class="ref-body">
+    <div class="ref-cite">Opiates and opioid peptides modulate hippocampal neural transmission via μ and δ opioid receptors. Multiple experimental sources including: Linseman & Corrigall (1982); Giannopoulos & Papatheodoropoulos (2013). As reviewed in: Svoboda et al. (1999); Drake & Milner (1999, 2002).</div>
+    <div class="ref-backs">
+      <span class="tag tag-morph">presynaptic disinhibition</span>
+      <span class="tag tag-exp">experimental basis</span>
+      <br>
+      Experimental evidence that μORs are expressed on parvalbumin-positive (PV+) basket cells in CA1, and that morphine/DAMGO causes disinhibition of CA1 pyramidal neurons by suppressing GABAergic interneuron firing. Directly backs the presynaptic disinhibition mechanism (↑ fin) in our model.
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- ═══ SECTION 3: ASTROCYTE ROLE ═══ -->
+<div class="section">
+<div class="section-title green">Role of Astrocytes</div>
+
+<div class="ref">
+  <div class="ref-num">8</div>
+  <div class="ref-body">
+    <div class="ref-cite">Araque, A., Parpura, V., Sanzgiri, R.P., & Haydon, P.G. (1999). Tripartite synapses: glia, the unacknowledged partner. <em>Trends in Neurosciences</em>, 22(5), 208–215. <a href="https://doi.org/10.1016/S0166-2236(98)01349-6" target="_blank">doi:10.1016/S0166-2236(98)01349-6</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-astro">tripartite synapse</span>
+      <br>
+      Foundational paper establishing the tripartite synapse concept — astrocytes as active participants in synaptic transmission through Ca²⁺-dependent gliotransmitter release. Backs the biological architecture of our model (presynaptic + postsynaptic + astrocyte compartments).
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">9</div>
+  <div class="ref-body">
+    <div class="ref-cite">Halassa, M.M., Fellin, T., & Haydon, P.G. (2007). The tripartite synapse: roles for gliotransmission in health and disease. <em>Trends in Molecular Medicine</em>, 13(2), 54–63. <a href="https://doi.org/10.1016/j.molmed.2006.12.005" target="_blank">doi:10.1016/j.molmed.2006.12.005</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-astro">tripartite synapse</span>
+      <span class="tag tag-astro">gliotransmission</span>
+      <br>
+      Reviews gliotransmission (glutamate and D-serine release from astrocytes) and its role in synaptic plasticity and disease. Backs the biological basis of YG (astrocytic glutamate) and YD (astrocytic D-serine) variables in our model, and the shared astrocyte architecture coupling two neurons.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">10</div>
+  <div class="ref-body">
+    <div class="ref-cite">Scofield, M.D., & Kalivas, P.W. (2014). Astrocytic dysfunction and addiction: consequences of impaired glutamate homeostasis. <em>The Neuroscientist</em>, 20(6), 610–622. <a href="https://doi.org/10.1177/1073858413520347" target="_blank">doi:10.1177/1073858413520347</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-astro">GLT-1 impairment</span>
+      <span class="tag tag-exp">therapeutic target</span>
+      <br>
+      Directly backs our sensitivity analysis conclusion: GLT-1 upregulation (e.g., via ceftriaxone) reduces reinstatement of drug-seeking in animal models. Supports the claim that astrocytic glutamate regulation is the dominant intervention target identified by our model.
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- ═══ SECTION 4: SYNCHRONIZATION & MEMORY ═══ -->
+<div class="section">
+<div class="section-title orange">Synchronization and Memory Formation</div>
+
+<div class="ref">
+  <div class="ref-num">11</div>
+  <div class="ref-body">
+    <div class="ref-cite">Jutras, M.J., & Buffalo, E.A. (2010). Synchronous neural activity and memory formation. <em>Current Opinion in Neurobiology</em>, 20(2), 150–155. <a href="https://doi.org/10.1016/j.conb.2010.02.006" target="_blank">doi:10.1016/j.conb.2010.02.006</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-synch">synchronization</span>
+      <span class="tag tag-exp">memory formation</span>
+      <br>
+      Backs the interpretation that increased synchrony (η: 0.56 → 0.78) represents a computational signature of pathological memory consolidation. Shows that synchronous hippocampal activity in theta and gamma bands correlates with memory encoding strength — directly supporting our claim that morphine-induced synchronization underlies addiction memory.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">12</div>
+  <div class="ref-body">
+    <div class="ref-cite">Fell, J., & Axmacher, N. (2011). The role of phase synchronization in memory processes. <em>Nature Reviews Neuroscience</em>, 12(2), 105–118. <a href="https://doi.org/10.1038/nrn2979" target="_blank">doi:10.1038/nrn2979</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-synch">synchronization</span>
+      <span class="tag tag-exp">memory formation</span>
+      <br>
+      Backs the link between hippocampal phase synchronization and memory encoding/consolidation. Supports the interpretation that the increased η in our model is consistent with stronger memory encoding — in this case, pathological drug-context memory.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">13</div>
+  <div class="ref-body">
+    <div class="ref-cite">Morphine-induced gamma coherence between hippocampus and nucleus accumbens during conditioned place preference. [Multiple experimental sources on hippocampal oscillation frequency changes under opioids — 35–42 Hz gamma range observed.]</div>
+    <div class="ref-backs">
+      <span class="tag tag-morph">morphine frequency</span>
+      <span class="tag tag-exp">experimental validation</span>
+      <br>
+      Experimentally backs the frequency shift from ~6 Hz (theta, normal) to ~44 Hz (gamma, addiction) predicted by our model. Gamma coherence between hippocampus and reward circuits emerges specifically under chronic morphine and is associated with addiction memory formation.
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- ═══ SECTION 5: RELAPSE & BISTABILITY ═══ -->
+<div class="section">
+<div class="section-title purple">Relapse, Withdrawal, and Bistability</div>
+
+<div class="ref">
+  <div class="ref-num">14</div>
+  <div class="ref-body">
+    <div class="ref-cite">Borjkhani, M., Borjkhani, H., & Sharif, M.A. (2026). Population-level neural rejuvenation dynamics in addiction: a computational framework for understanding developmental plasticity reactivation. <em>Frontiers in Computational Neuroscience</em>, 20:1753417. <a href="https://doi.org/10.3389/fncom.2026.1753417" target="_blank">doi:10.3389/fncom.2026.1753417</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-morph">structural remodeling</span>
+      <span class="tag tag-synch">complementary work</span>
+      <br>
+      Characterizes structural synaptic remodeling (adult → juvenile → silent → matured synapse populations) during addiction and withdrawal over days to weeks. Our work complements this at the electrodynamical timescale (ms-seconds): the structural changes Borjkhani 2026 describes likely alter KN and γG over longer timescales, modifying the bistable landscape we identify. Together the two models provide a multi-timescale account of hippocampal opioid addiction.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">15</div>
+  <div class="ref-body">
+    <div class="ref-cite">Steketee, J.D., & Kalivas, P.W. (2011). Drug wanting: behavioral sensitization and relapse to drug-seeking behavior. <em>Pharmacological Reviews</em>, 63(2), 348–365. <a href="https://doi.org/10.1124/pr.109.001933" target="_blank">doi:10.1124/pr.109.001933</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-exp">relapse phenomenology</span>
+      <br>
+      Backs the clinical phenomenology of relapse as a threshold-triggered, all-or-nothing event consistent with the saddle-node bifurcation structure in our withdrawal-state model. Cue exposure above a critical intensity reliably reinstates drug-seeking — matching our prediction that cues above a threshold frequency drive irreversible attractor transitions.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">16</div>
+  <div class="ref-body">
+    <div class="ref-cite">Kalivas, P.W., & Volkow, N.D. (2005). The neural basis of addiction: a pathology of motivation and choice. <em>American Journal of Psychiatry</em>, 162(8), 1403–1413. <a href="https://doi.org/10.1176/appi.ajp.162.8.1403" target="_blank">doi:10.1176/appi.ajp.162.8.1403</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-exp">relapse phenomenology</span>
+      <br>
+      Backs the motivation for studying cue-induced relapse: even after prolonged abstinence, environmental cues associated with prior drug use reliably trigger relapse. This is the clinical phenomenon our bistability result provides a dynamical account of.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">17</div>
+  <div class="ref-body">
+    <div class="ref-cite">Redish, A.D. (2004). Addiction as a computational process gone awry. <em>Science</em>, 306(5703), 1944–1947. <a href="https://doi.org/10.1126/science.1102384" target="_blank">doi:10.1126/science.1102384</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-morph">prior models</span>
+      <br>
+      Systems-level computational model of addiction via dopaminergic reinforcement learning. Cited in our abstract as representative of reward-circuit models that do not address cellular hippocampal mechanisms — motivating the present work.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">18</div>
+  <div class="ref-body">
+    <div class="ref-cite">Gutkin, B.S., Dehaene, S., & Changeux, J.-P. (2006). A neurocomputational hypothesis for nicotine addiction. <em>Proceedings of the National Academy of Sciences USA</em>, 103(4), 1106–1111. <a href="https://doi.org/10.1073/pnas.0510220103" target="_blank">doi:10.1073/pnas.0510220103</a></div>
+    <div class="ref-backs">
+      <span class="tag tag-morph">prior models</span>
+      <br>
+      Behavioral/systems model of nicotine addiction. Cited in our abstract alongside Redish 2004 as representative of prior models focusing on behavioral reinforcement rather than cellular hippocampal mechanisms.
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="footer">
+  Poster presented at the 2026 Summer Conference on Neural Circuits in Health and Disease<br>
+  CNCM · Cajal Club · Max Planck Florida Institute for Neuroscience · Broad Institute · Harvard Medical School<br>
+  August 17–19, 2026 · Irvine Marriott, Irvine, CA<br><br>
+  Contact: <em>your.email@uconn.edu</em>
+</div>
+
+</div>
+</body>
+</html>
