@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>References — Computational Modeling of Astrocyte Mediated Tripartite Synapses in Opioid Addiction
-</title>
+<title>References — Opioid Addiction & Hippocampal Synchronization</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: Georgia, serif; background: #f8f8f4; color: #1a1a1a; padding: 2rem 1rem; }
@@ -50,8 +49,16 @@
 
 <h1>Annotated References</h1>
 <div class="subtitle">Opioid Addiction Affects Neuronal Synchronization in the Hippocampus:<br>Dynamical Analysis of Astrocyte-Mediated Synchrony and Relapse Mechanisms</div>
-<div class="authors">Zeinab Tajik Mansoury · Fariba Bahrami . Mehdi Borjkhani<br>
-Presented at: 2026 Summer Conference on Neural Circuits in Health and Disease — CNCM/Cajal Club · Irvine, CA · August 17–19, 2026</div>
+<div class="authors">
+Zeinab Tajik Mansoury<sup>1,2,3</sup> &nbsp;·&nbsp; Mehdi Borjkhani<sup>4</sup> &nbsp;·&nbsp; Fariba Bahrami<sup>5</sup><br>
+<span style="font-size:0.78rem;color:#888;font-style:normal;">
+<sup>1</sup>Department of Biomedical Engineering, University of Connecticut, Storrs, CT, USA &nbsp;·&nbsp;
+<sup>2</sup>Institute of Brain and Cognitive Science, University of Connecticut, Storrs, CT, USA &nbsp;·&nbsp;
+<sup>3</sup>Center for Addiction Science and Innovation, University of Connecticut, Storrs, CT, USA &nbsp;·&nbsp;
+<sup>4</sup>International Centre for Translational Eye Research, Institute of Physical Chemistry, Warsaw, Poland &nbsp;·&nbsp;
+<sup>5</sup>School of Electrical and Computer Engineering, University of Tehran, Tehran, Iran
+</span>
+</div>
 
 <!-- ═══ SECTION 1: BASE MODEL ═══ -->
 <div class="section">
@@ -315,9 +322,96 @@ Presented at: 2026 Summer Conference on Neural Circuits in Health and Disease �
 
 <div class="footer">
   Poster presented at the 2026 Summer Conference on Neural Circuits in Health and Disease<br>
-  CNCM · Cajal Club <br>
+  CNCM · Cajal Club<br>
   August 17–19, 2026 · Irvine Marriott, Irvine, CA<br><br>
-  Contact: <em>Niloofar.tm@gmail.com</em>
+  Contact: <em>niloofar.tm@gmail.com</em> · <a href="https://www.linkedin.com/in/zeinabtm/" target="_blank" style="color:#0A66C2;font-weight:500;">LinkedIn: linkedin.com/in/zeinabtm</a>
+</div>
+
+<!-- VALIDATION SECTION -->
+<div class="section">
+<div class="section-title" style="background:#5B2C8D">Model Validation — Parameters Calibrated Against Experimental Data</div>
+<p style="font-size:0.85rem;color:#555;margin-bottom:1rem;font-family:Georgia,serif;line-height:1.6">
+The following model outputs were validated against experimental findings (thesis §5-4). Each metric was compared to published experimental data to confirm biological plausibility of the parameter calibration.
+</p>
+
+<div class="ref">
+  <div class="ref-num">V1</div>
+  <div class="ref-body">
+    <div class="ref-cite"><strong style="color:#1D5F6E">I_EPSCs amplitude — ~160% increase in addiction state</strong></div>
+    <div class="ref-backs">
+      <span class="tag tag-morph">postsynaptic</span><span class="tag tag-exp">validated</span><br>
+      <strong>Model:</strong> Mean-field EPSC amplitude increases ~160% under addiction-state parameters (elevated b₀, increased astrocytic D-serine Y_D modulating NMDA currents).<br>
+      <strong>Experimental basis:</strong> μOR activation reduces Mg²⁺ block and increases NMDAR conductance in hippocampal CA1 neurons. A ~160% EPSC increase is consistent with documented morphine-induced NMDA potentiation and matches the signal range reported in Borjkhani et al. (2018a) [ref 4]. Experimental source cited as [40] in thesis.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">V2</div>
+  <div class="ref-body">
+    <div class="ref-cite"><strong style="color:#1D5F6E">Astrocytic gliotransmitter Y_G — ~210% increase in addiction state</strong></div>
+    <div class="ref-backs">
+      <span class="tag tag-astro">GLT-1 / gliotransmission</span><span class="tag tag-exp">validated</span><br>
+      <strong>Model:</strong> Astrocytic glutamate production Y_G is ~210% higher in addiction due to impaired GLT-1 (reduced |γG|) and elevated synaptic glutamate activating mGluR receptors.<br>
+      <strong>Experimental basis:</strong> Consistent with the ~250% gliotransmitter increase reported in Borjkhani et al. (2018a) [ref 4], itself validated against experimental measures of extracellular glutamate elevation under chronic morphine. GLT-1 attenuation under opioids is backed by Xu et al. (2003) [thesis ref 26] and Scofield & Kalivas (2014) [ref 10].
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">V3</div>
+  <div class="ref-body">
+    <div class="ref-cite"><strong style="color:#1D5F6E">Presynaptic disinhibition — increased f_in and k₀ under morphine</strong></div>
+    <div class="ref-backs">
+      <span class="tag tag-morph">presynaptic</span><span class="tag tag-exp">validated</span><br>
+      <strong>Model:</strong> f_in increases 0.3→0.4 KHz, k₀ doubles (2→4) under morphine, producing 7-fold output frequency increase (0.006→0.044 KHz).<br>
+      <strong>Experimental basis:</strong> μOR activation on GABAergic interneurons suppresses GABA release and disinhibits CA1 pyramidal neurons — one of the most robustly documented opioid effects in hippocampus. Increased pyramidal excitability and theta-to-gamma frequency transitions under morphine are experimentally confirmed. Backed by thesis refs [13][38]; Borjkhani et al. (2018a, 2018b) [refs 4, 5].
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">V4</div>
+  <div class="ref-body">
+    <div class="ref-cite"><strong style="color:#1D5F6E">GLT-1 transporter activity — 50% reduction under morphine (|γG|: 4→2)</strong></div>
+    <div class="ref-backs">
+      <span class="tag tag-astro">GLT-1</span><span class="tag tag-exp">validated</span><br>
+      <strong>Model:</strong> |γG| reduced from 4 (normal) to 2 (addiction) — 50% reduction in astrocytic glutamate reuptake efficiency.<br>
+      <strong>Experimental basis:</strong> Chronic morphine decreases GLT-1 surface expression and activity in perisynaptic astrocytes. Xu et al. (2003) [thesis ref 26] showed GLT-1 increases during withdrawal (implying it was decreased during exposure). Consistent range with experimental GLT-1 attenuation under opioids. Scofield & Kalivas (2014) [ref 10] back GLT-1 as a primary addiction-state intervention target.
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">V5</div>
+  <div class="ref-body">
+    <div class="ref-cite"><strong style="color:#1D5F6E">Output frequency — theta (~6 Hz normal) to gamma (~44 Hz addiction)</strong></div>
+    <div class="ref-backs">
+      <span class="tag tag-synch">frequency range</span><span class="tag tag-exp">validated</span><br>
+      <strong>Model:</strong> Normal state ~6 Hz (theta), addiction state ~44 Hz (gamma). 7-fold increase under morphine.<br>
+      <strong>Experimental basis:</strong> CA1 pyramidal neurons fire at 1–10 Hz during exploration (theta band). Chronic morphine induces gamma-frequency coherence (35–42 Hz) between hippocampus and nucleus accumbens during conditioned place preference (Borjkhani et al., 2018b [ref 5]). Model theta-to-gamma transition directly matches experimental observations. Jutras & Buffalo (2010) [ref 11]; Fell & Axmacher (2011) [ref 12].
+    </div>
+  </div>
+</div>
+
+<div class="ref">
+  <div class="ref-num">V6</div>
+  <div class="ref-body">
+    <div class="ref-cite"><strong style="color:#1D5F6E">Synchronization coefficient η — 0.56 (normal) → 0.78 (addiction)</strong></div>
+    <div class="ref-backs">
+      <span class="tag tag-synch">synchronization</span><span class="tag tag-exp">validated</span><br>
+      <strong>Model:</strong> 39% increase in η over 25 simulations per condition, driven by shared astrocytic coupling under impaired GLT-1.<br>
+      <strong>Experimental basis:</strong> Increased hippocampal synchrony under opioids is consistent with experimental LFP recordings showing elevated gamma coherence during drug-associated memory formation. Synchronous hippocampal activity is linked to memory encoding strength (Jutras & Buffalo 2010 [ref 11]; Fell & Axmacher 2011 [ref 12]). Direction and magnitude are qualitatively consistent with opioid-enhanced network synchrony in Borjkhani et al. (2018b) [ref 5].
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="footer">
+  Poster presented at the 2026 Summer Conference on Neural Circuits in Health and Disease<br>
+  CNCM · Cajal Club · August 17–19, 2026 · Irvine Marriott, Irvine, CA<br><br>
+  Contact: <em>niloofar.tm@gmail.com</em> · <a href="https://www.linkedin.com/in/zeinabtm/" target="_blank" style="color:#0A66C2;font-weight:500;">LinkedIn: linkedin.com/in/zeinabtm</a>
 </div>
 
 </div>
